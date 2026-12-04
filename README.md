@@ -14,7 +14,7 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 Computer Science Student at Tamil Nadu Government Polytechnic College, Madurai.
+- 🎓 Web Designing Student at Tamil Nadu Government Polytechnic College, Madurai.
 - 💻 Interested in Web Designing and Front-End Development.
 - 🌱 Currently improving my HTML, CSS, JavaScript and Bootstrap skills.
 - 🏢 Completed a 90-hour Web Designing Internship at RAIL INFOTECH SERVICES.
